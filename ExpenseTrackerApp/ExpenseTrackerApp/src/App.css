@@ -1,0 +1,23 @@
+
+.container {
+  padding: 20px;
+  max-width: 600px;
+  margin: auto;
+}
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.expense-list {
+  list-style: none;
+  padding: 0;
+}
+.expense-list li {
+  display: flex;
+  justify-content: space-between;
+  margin: 8px 0;
+  background: #f4f4f4;
+  padding: 8px;
+  border-radius: 4px;
+}
